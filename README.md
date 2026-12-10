@@ -54,3 +54,4 @@ Set a budget alert first, and delete the resource group when you finish experime
 - [ ] Connect the Retail Sales Dashboard to this database
 - [ ] Add an alert when the reject rate goes above 5%
 - [ ] Terraform for the whole environment
+# cloud-sales-pipeline
